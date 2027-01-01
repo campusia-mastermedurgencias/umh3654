@@ -2966,7 +2966,7 @@ function enlazaChk(id, box) {
   const Sm = lab(id).sim;
   box.querySelectorAll('input[data-c]').forEach(i => i.onchange = () => { const c = i.dataset.c, k = i.dataset.ck; Sm[c] = i.checked ? [...new Set([...(Sm[c] || []), k])] : (Sm[c] || []).filter(y => y !== k); experimento(id); pintaSim(id); const q = $('sim-' + id).querySelector(`input[data-c="${c}"][data-ck="${k}"]`); if (q) q.focus(); });
 }
-const txts = (dict, f = x => x) => Object.fromEntries(Object.keys(dict).map(k => [k, f(dict[k], k)]));
+const txts = (dict, f = x => x) => Object.fromEntries(Object.keys(dict).map(k => [k, f(dict[k])]));  // f solo recibe el texto: rt(x, k) tomaría la clave por idioma
 const marca = (b, si, no) => `<li class="${b ? 'ok' : 'no'}"><span aria-hidden="true">${b ? '✓' : '✕'}</span> ${esc(b ? si : no)}</li>`;
 /* barra de puntuación con tramos de color */
 function barraPuntos(v, max, tramos, tit, n = max) {
