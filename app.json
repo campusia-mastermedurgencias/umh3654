@@ -1,0 +1,93 @@
+{
+  "slug": "umh3654",
+  "name": "umh3654",
+  "tagline": "Emergencias médicas hospitalarias (UMH 3654)",
+  "description": "Seis laboratorios interactivos y un simulacro de examen: regla de Ottawa y escala WFNS, ABC/2 y puntuación ICH, contenido y transporte de oxígeno, reperfusión del infarto con elevación del ST, clasificación de Maastricht y puntuación ABC de transfusión masiva. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3654 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "Cuando el tiempo *es tejido*",
+  "lede": "Seis laboratorios y un simulacro de examen.",
+  "logo_icon": "clock",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3654 · Hospital medical emergencies"
+    },
+    "pt": {
+      "title": "umh3654 · Emergências médicas hospitalares"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisco Javier Fernández Sánchez",
+      "orcid": "0000-0001-7013-2189",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Marta González Lorenzo",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisca López Sánchez",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ricardo Serrano García",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Alberto Cordero Fort",
+      "orcid": "0000-0003-0000-7109",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Eva María de Miguel Balsa",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Raimundo Vicente Miralles",
+      "orcid": "0000-0002-6766-3103",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    },
+    {
+      "name": "Juan Manuel Caturla Such",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    },
+    {
+      "name": "Pascual Marco Vera",
+      "orcid": "0000-0002-3412-7566",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    }
+  ]
+}
