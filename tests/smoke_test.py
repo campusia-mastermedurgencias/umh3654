@@ -90,6 +90,11 @@ async def main():
                 if 'undefined' in tx or '[object' in tx or 'NaN' in tx or '∞' in tx: mal.append(i)
                 if l == 'en' and any(w in tx for w in (' paciente', 'Laboratorio', 'Siguiente', ' fármaco', 'Dosis ', 'Elige')): mal.append((i, [w for w in (' paciente', 'Laboratorio', 'Siguiente', ' fármaco', 'Dosis ', 'Elige') if w in tx]))
             check(f'todas las pantallas en {l}', not mal, str(mal)); check(f'sin huecos de traducción ({l})', await h.faltan_traducciones() == [])
+        cas = {}                                                        # casillas de los simuladores en cada idioma (regresión: rt(x, clave) las dejaba en español)
+        for lg in ('es', 'en'):
+            await h.idioma(lg); cas[lg] = []
+            for l in LABS: await p.evaluate(f"go(hubDe('{l}'))"); cas[lg] += await p.evaluate(f"[...document.querySelectorAll('#sim-{l} .fa-chk')].map(e=>e.innerText.trim())")
+        igual = [a for a, b in zip(cas['es'], cas['en']) if a == b]; check(f"casillas de los simuladores traducidas ({len(cas['en'])})", len(cas['es']) == len(cas['en']) and not igual, str(igual))
         await h.idioma('en'); await p.evaluate("go(hubDe('abc'))"); await cap('en_abc'); await h.idioma('es')
         # móvil
         await p.set_viewport_size({'width': 375, 'height': 800}); mal = []
